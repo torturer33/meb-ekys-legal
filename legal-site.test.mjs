@@ -100,7 +100,7 @@ for (const page of legalDocuments) {
     );
     assert.match(
       source,
-      /Son güncelleme tarihi:\s*<time datetime=["']2026-07-28["']>28 Temmuz 2026<\/time>/,
+      /Son güncelleme tarihi:\s*<time datetime=["']2026-12-05["']>5 Aralık 2026<\/time>/,
     );
     assert.equal((source.match(/<time\b/gi) ?? []).length, 2);
   });
