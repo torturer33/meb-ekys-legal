@@ -126,7 +126,7 @@ for (const page of pages) {
     }
 
     assert.match(source, /Serhat Okan/);
-    assert.match(source, /torturer33@gmail\.com/);
+    assert.match(source, /destek@torturer33\.com/);
 
     for (const prohibited of prohibitedSource) {
       assert.equal(source.toLowerCase().includes(prohibited.toLowerCase()), false, `${page} must not include ${prohibited}`);
@@ -246,7 +246,7 @@ test('privacy policy discloses EKYS Akademi personal-data practices', () => {
     'Google',
     'KVKK’nın 11. maddesi',
     'hesabı sil',
-    'mailto:torturer33@gmail.com',
+    'mailto:destek@torturer33.com',
   ]) {
     assert.ok(source.includes(disclosure), `privacy policy must disclose ${disclosure}`);
   }
@@ -333,7 +333,7 @@ test('terms of service describes the EKYS Akademi educational service and lifeti
     'kesintisiz',
     'emredici tüketici mevzuatından doğan haklarınızı',
     'Türkiye Cumhuriyeti hukukuna',
-    'mailto:torturer33@gmail.com',
+    'mailto:destek@torturer33.com',
   ]) {
     assert.ok(source.includes(disclosure), `terms of service must disclose ${disclosure}`);
   }
@@ -411,7 +411,7 @@ test('application rules protect accounts, learning content, and fair enforcement
     'üçüncü kişilere ait kişisel verileri',
     'orantılı',
     'inceleme talebinizi',
-    'mailto:torturer33@gmail.com',
+    'mailto:destek@torturer33.com',
   ]) {
     assert.ok(source.includes(disclosure), `application rules must disclose ${disclosure}`);
   }

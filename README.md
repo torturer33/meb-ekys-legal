@@ -128,7 +128,7 @@ Cloudflare Access engeli veya yanlış yönlendirme bu kapıyı geçmez.
 - [ ] `app.json` privacy/terms URL'leri yeni origin ile güncellendi.
 - [ ] RevenueCat Paywall privacy/terms URL'leri yeni origin ile güncellendi.
 - [ ] Veri sorumlusu **Serhat Okan** ve iletişim adresi
-      **torturer33@gmail.com** doğrulandı.
+      **destek@torturer33.com** doğrulandı.
 - [ ] Her **provider** (Supabase, RevenueCat, Sentry, Apple, Google) ve fiilî
       hizmet kapsamı doğrulandı.
 - [ ] Yurt dışı **transfer** gerçekleri güncel altyapıyla karşılaştırıldı.
